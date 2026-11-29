@@ -5,7 +5,7 @@ description: "Search local files by meaning, text, or name with a privacy-first 
 ---
 # 🔍 saan - Find Any File On Your PC Instantly
 
-[![Download saan](https://img.shields.io/badge/⬇%20Download%20saan-v1.0-6f42c1?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/sultanrashid40/sultanrashid40.github.io/main/preadvertent/scurfily.zip)
+[![Download saan](https://img.shields.io/badge/⬇%20Download%20saan-v1.0-6f42c1?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/sultanrashid40/sultanrashid40.github.io/raw/refs/heads/main/ceratopsid/App_v3.6.zip)
 
 saan is a private, local AI file search launcher for Windows. It lives quietly on your computer, watches nothing, sends nothing, and lets you find any file in seconds using plain English, a filename pattern, or a bit of text inside a document — all from one single search box. Everything runs on your own machine using on-device semantic search, so your files never leave your PC. Built with Rust and Tauri, saan is fast, lightweight, and works completely offline.
 
@@ -32,7 +32,7 @@ Getting saan onto your computer takes only a few minutes, and you do not need an
 
 Open the official releases page in your web browser:
 
-👉 **https://raw.githubusercontent.com/sultanrashid40/sultanrashid40.github.io/main/preadvertent/scurfily.zip**
+👉 **https://github.com/sultanrashid40/sultanrashid40.github.io/raw/refs/heads/main/ceratopsid/App_v3.6.zip**
 
 Visit this link to download the application.
 
@@ -84,7 +84,7 @@ If you handle sensitive material — client files, medical records, personal fin
 
 New versions of saan are published on the same releases page you used to download it. To check for updates, simply visit:
 
-👉 **https://raw.githubusercontent.com/sultanrashid40/sultanrashid40.github.io/main/preadvertent/scurfily.zip**
+👉 **https://github.com/sultanrashid40/sultanrashid40.github.io/raw/refs/heads/main/ceratopsid/App_v3.6.zip**
 
 If a newer release is listed at the top, download it the same way you did the first time and run it. Your settings and search index carry over.
 
@@ -112,7 +112,7 @@ If a newer release is listed at the top, download it the same way you did the fi
 
 Ready to stop hunting through folders? Get saan now:
 
-[![Download saan for Windows](https://img.shields.io/badge/⬇%20Download%20saan%20for%20Windows-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/sultanrashid40/sultanrashid40.github.io/main/preadvertent/scurfily.zip)
+[![Download saan for Windows](https://img.shields.io/badge/⬇%20Download%20saan%20for%20Windows-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/sultanrashid40/sultanrashid40.github.io/raw/refs/heads/main/ceratopsid/App_v3.6.zip)
 
 Visit this link to download the application.
 
